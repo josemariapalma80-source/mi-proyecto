@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal informativo sobre el proceso electoral de Gonzanamá 2026-2027.">
+  <title>Elecciones Gonzanamá 2026–2027</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <a class="brand" href="#inicio">GONZANAMÁ <span>2026–2027</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#inicio">Inicio</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#calendario">Calendario</a>
+        <a href="#participacion">Participación</a>
+        <a href="#fuentes">Fuentes</a>
+      </div>
+    </nav>
+    <div class="hero-content" id="inicio">
+      <p class="eyebrow">INFORMACIÓN CIUDADANA</p>
+      <h1>Elecciones<br><span>Gonzanamá</span></h1>
+      <p class="hero-subtitle">Elecciones Seccionales y del CPCCS · periodo 2027–2031</p>
+      <p class="hero-copy">La jornada electoral nacional se realizó el 29 de noviembre de 2026. Consulta información y resultados oficiales en los canales del Consejo Nacional Electoral.</p>
+      <a class="button button-light" href="#proceso">Conocer el proceso</a>
+    </div>
+    <div class="hero-mark" aria-hidden="true">G</div>
+  </header>
+
+  <main>
+    <section class="notice" aria-label="Aviso importante">
+      <strong>Importante:</strong> Este sitio es un proyecto informativo independiente. No es una página oficial del CNE ni del GAD. Este sitio no publica resultados propios. Las actas, resultados y proclamaciones deben verificarse en los canales oficiales del CNE.
+    </section>
+
+    <section class="section" id="proceso">
+      <div class="section-heading">
+        <p class="eyebrow">INFORMACIÓN GENERAL</p>
+        <h2>Conoce el proceso electoral</h2>
+        <p>La participación democrática requiere información confiable, respeto y responsabilidad.</p>
+      </div>
+      <div class="cards">
+        <article class="info-card">
+          <div class="card-icon">01</div>
+          <h3>Información</h3>
+          <p>Consulta comunicados, normativa, convocatorias y disposiciones publicadas por las autoridades electorales.</p>
+        </article>
+        <article class="info-card">
+          <div class="card-icon">02</div>
+          <h3>Participación</h3>
+          <p>Infórmate sobre los mecanismos de participación y verifica los requisitos aplicables en fuentes oficiales.</p>
+        </article>
+        <article class="info-card">
+          <div class="card-icon">03</div>
+          <h3>Transparencia</h3>
+          <p>Contrasta la información, evita difundir rumores y revisa los resultados únicamente cuando sean oficiales.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section timeline-section" id="calendario">
+      <div class="section-heading">
+        <p class="eyebrow">PLANIFICACIÓN</p>
+        <h2>Calendario electoral</h2>
+        <p>Fechas generales del proceso nacional; revisa las resoluciones y actualizaciones del CNE para el detalle oficial.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item"><span class="timeline-dot"></span><div><span class="status">Etapa del proceso</span><h3>Convocatoria y calendario</h3><p>El CNE aprobó el inicio del periodo electoral en febrero de 2026 y publicó el calendario correspondiente.</p></div></div>
+        <div class="timeline-item"><span class="timeline-dot"></span><div><span class="status">Etapa del proceso</span><h3>Inscripción y calificación</h3><p>Las candidaturas se tramitaron conforme al calendario y a las resoluciones de la autoridad electoral.</p></div></div>
+        <div class="timeline-item"><span class="timeline-dot"></span><div><span class="status">Etapa del proceso</span><h3>Campaña electoral</h3><p>La campaña se desarrolló dentro de los plazos y reglas establecidos por el CNE.</p></div></div>
+        <div class="timeline-item"><span class="timeline-dot"></span><div><span class="status">29 de noviembre de 2026</span><h3>Jornada electoral</h3><p>La votación nacional se realizó el 29 de noviembre de 2026. Consulta actas, resultados y proclamaciones oficiales en el portal del CNE.</p></div></div>
+      </div>
+    </section>
+
+    <section class="participation" id="participacion">
+      <div>
+        <p class="eyebrow">TU VOZ CUENTA</p>
+        <h2>Participar también es informarse.</h2>
+        <p>Antes de compartir una noticia electoral, revisa quién la publica, su fecha y si existe confirmación oficial.</p>
+      </div>
+      <a class="button button-dark" href="https://www.cne.gob.ec/" target="_blank" rel="noopener noreferrer">Visitar el CNE ↗</a>
+    </section>
+
+    <section class="section sources" id="fuentes">
+      <div class="section-heading">
+        <p class="eyebrow">CONSULTA RESPONSABLE</p>
+        <h2>Fuentes de información</h2>
+        <p>Utiliza estos canales para verificar información electoral y disposiciones vigentes.</p>
+      </div>
+      <div class="source-list">
+        <a href="https://www.cne.gob.ec/elecciones-seccionales-3/" target="_blank" rel="noopener noreferrer"><span>Consejo Nacional Electoral · Elecciones Seccionales</span><b>Consultar ↗</b></a>
+        <a href="https://www.gonzanama.gob.ec/" target="_blank" rel="noopener noreferrer"><span>GAD Municipal de Gonzanamá</span><b>Consultar ↗</b></a>
+      </div>
+      <p class="small-note">Si alguno de estos enlaces cambia, ingresa al portal institucional correspondiente desde un buscador confiable.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">GONZANAMÁ <span>2026–2027</span></div>
+    <p>Proyecto educativo e informativo · No oficial ni afiliado al CNE.</p>
+    <p>© <span id="year"></span> · Información sujeta a verificación.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
